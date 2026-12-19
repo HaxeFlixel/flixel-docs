@@ -60,7 +60,7 @@ This means that, depending on your save needs, when loading a save slot you may 
 
 When you save data to a given `FlxSave` save slot there is, of course, the possibility that data already exists in that slot (hopefully your saved data from an earlier save). One way to test for this is to check if one of your variables is null. If save data does already exist and you plan to save an entire fresh set of new data, then to avoid carrying over values from an earlier save you may wish to either go through and initialize or reset each of the potentially saved variables to some default value (or null) before saving your new set, or you may wish to erase the save data entirely (probably not a good idea if you're using `FlxG.save`).
 
-`FlxSave` provides an `.erase()` method to help with this process, but keep in mind that calling it on a bound `FlxSave` variable will: immediately erase all the data in .data, save the slot in the erased state (any earlier data is now completely gone), and also destroy the binding to the save slot. This last point is important to note, as after the binding has been broken `FlxSave` may still let you assign to .data and even call other methods without errors to indicate that the data is not actually being stored at all. So if you do use the `.erase()` method, don't forget to call `.bind()` again before you save or load any further data.
+Call `.erase()` on a bound `FlxSave` to clear the saved slot and reset `.data` to an empty object. It returns `false` if the save is not bound. On success, the save stays bound to the same slot, so you can write new values and call `.flush()` without calling `.bind()` again.
 
 #### Other methods
 
