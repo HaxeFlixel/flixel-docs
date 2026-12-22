@@ -134,6 +134,10 @@ Free Texture Packer is an open source tool that allows you to pack multiple imag
 
 SpriteSheet.dev is a free browser tool that packs frames or a GIF into one atlas with Sparrow XML or TexturePacker JSON, and cuts existing sheets back into frames. Nothing is uploaded.
 
+### [SpriteAI Sprite Sheet Maker](https://spriteai.io/sprite-sheet-maker)
+
+A free browser tool for combining separate PNG animation frames into an equal-cell transparent sprite sheet. It supports natural filename ordering, visible-bottom alignment for uneven character frames, and PNG plus atlas JSON export. Files are processed locally in the browser.
+
 ## Sound Editors
 
 ### [Audacity](https://www.audacityteam.org/)
