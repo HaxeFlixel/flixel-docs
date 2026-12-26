@@ -134,6 +134,10 @@ Free Texture Packer is an open source tool that allows you to pack multiple imag
 
 SpriteSheet.dev is a free browser tool that packs frames or a GIF into one atlas with Sparrow XML or TexturePacker JSON, and cuts existing sheets back into frames. Nothing is uploaded.
 
+### [Celpix](https://celpix.app/)
+
+A free, local-only browser toolkit for 2D sprite sheets and HaxeFlixel / Friday Night Funkin' atlases. Pack PNG frames into uniform sheets with bottom-center foot alignment and export Sparrow v2 XML, Phaser 3, Godot 4, Unity, JSON Hash, or CSS `steps()`. It also includes a [Sparrow XML to GIF converter](https://celpix.app/tools/fnf-spritesheet-to-gif/) that respects trimmed `frameX`/`frameY` offsets and `rotated="true"` flags, plus an MIT TypeScript core ([`celpix-engine`](https://github.com/wangbohua2942/celpix-engine)). No signup, no server uploads.
+
 ## Sound Editors
 
 ### [Audacity](https://www.audacityteam.org/)
